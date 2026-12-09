@@ -3,7 +3,7 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Alex Morgan – Data Scientist</title>
+<title>Ben Anderson – Actuarial Science &amp; Data</title>
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Courier+Prime:ital,wght@0,400;0,700;1,400&display=swap" rel="stylesheet">
@@ -20,59 +20,65 @@ a{color:inherit}
 :focus-visible{outline:2px solid var(--accent);outline-offset:3px}
 
 /* Navigation */
-.nav{position:sticky;top:0;z-index:20;background:rgba(20,23,28,.92);backdrop-filter:blur(8px);border-bottom:1px solid var(--line)}
+.nav{position:sticky;top:0;z-index:20;background:rgba(20,23,28,.94);backdrop-filter:blur(8px);border-bottom:1px solid var(--line)}
 .nav-inner{max-width:960px;margin:0 auto;padding:0 1.5rem;display:flex;align-items:center;justify-content:space-between;min-height:60px}
 .brand{font-weight:700;text-decoration:none;letter-spacing:.02em}
-.menu{list-style:none;display:flex;gap:.5rem;padding:0}
-.menu>li{position:relative}
-.menu a,.drop-btn{display:block;padding:.7rem .9rem;color:var(--ink);text-decoration:none;background:none;border:0;font:inherit;cursor:pointer;border-radius:4px}
-.menu a:hover,.drop-btn:hover{color:var(--accent)}
-.drop-btn::after{content:" ▾";font-size:.8em}
-.dropdown{list-style:none;padding:.4rem;position:absolute;top:100%;left:0;min-width:240px;background:var(--surface);border:1px solid var(--line);border-radius:6px;box-shadow:0 12px 30px rgba(0,0,0,.45);opacity:0;visibility:hidden;transform:translateY(-4px);transition:opacity .15s,transform .15s,visibility .15s}
-.has-drop:hover .dropdown,.has-drop:focus-within .dropdown,.has-drop.open .dropdown{opacity:1;visibility:visible;transform:none}
-.dropdown a{padding:.6rem .8rem;font-size:.95rem}
-.dropdown a:hover{background:var(--bg)}
+.menu{list-style:none;display:flex;gap:.4rem;padding:0;align-items:center}
+.menu a{display:block;padding:.6rem .9rem;text-decoration:none;border-radius:4px}
+.menu a:hover{color:var(--accent)}
+.menu a.report-link{background:var(--accent);color:var(--bg);font-weight:700}
+.menu a.report-link:hover{filter:brightness(1.1);color:var(--bg)}
 .toggle{display:none;background:none;border:1px solid var(--line);color:var(--ink);font:inherit;padding:.4rem .8rem;border-radius:4px;cursor:pointer}
 
 /* Hero */
-.hero{max-width:960px;margin:0 auto;padding:7rem 1.5rem 6rem}
+.hero{max-width:960px;margin:0 auto;padding:6rem 1.5rem 4rem}
 .hero h1{font-size:clamp(2.2rem,6.5vw,4.2rem);line-height:1.1;font-weight:700;letter-spacing:-.02em;max-width:16ch}
 .cursor{display:inline-block;width:.5ch;height:.9em;margin-left:.1ch;background:var(--accent);vertical-align:-.1em;animation:blink 1s steps(1) infinite}
 @keyframes blink{50%{opacity:0}}
-.hero p{margin-top:1.8rem;max-width:56ch;color:var(--muted);font-size:1.15rem}
+.hero p{margin-top:1.8rem;max-width:58ch;color:var(--muted);font-size:1.15rem}
 .hero p strong{color:var(--ink);font-weight:400}
-.cta{display:inline-block;margin-top:2.2rem;padding:.8rem 1.4rem;background:var(--accent);color:var(--bg);text-decoration:none;font-weight:700;border-radius:4px}
+
+/* Featured report */
+.featured{max-width:960px;margin:0 auto 5rem;padding:0 1.5rem}
+.report{border:2px solid var(--accent);border-radius:8px;background:var(--surface);padding:2.2rem}
+.report h2{font-size:1.7rem;line-height:1.2}
+.report .sub{color:var(--accent);margin-top:.3rem}
+.report p{margin-top:1.2rem;max-width:62ch;color:var(--muted)}
+.cta{display:inline-block;margin-top:1.6rem;padding:.9rem 1.6rem;background:var(--accent);color:var(--bg);text-decoration:none;font-weight:700;border-radius:4px;font-size:1.1rem}
 .cta:hover{filter:brightness(1.1)}
 
-/* About */
-.about{max-width:960px;margin:0 auto;padding:4rem 1.5rem 6rem;border-top:1px solid var(--line)}
-.about h2{font-size:1.6rem;margin-bottom:1.5rem}
-.about p{max-width:62ch;margin-bottom:1.2rem;color:var(--muted)}
-.skills{list-style:none;padding:0;margin-top:2rem;display:flex;flex-wrap:wrap;gap:.6rem}
+/* Sections */
+.section{max-width:960px;margin:0 auto;padding:4rem 1.5rem;border-top:1px solid var(--line)}
+.section h2{font-size:1.6rem;margin-bottom:1.5rem}
+.section p{max-width:62ch;margin-bottom:1.2rem;color:var(--muted)}
+.job h3,.proj h3{font-size:1.15rem}
+.job .when{color:var(--accent);font-size:.95rem}
+.job,.proj{margin-bottom:2.2rem}
+.job ul,.proj ul{margin:.6rem 0 0 1.2rem;max-width:68ch;color:var(--muted)}
+.job li,.proj li{margin-bottom:.4rem}
+.tools{color:var(--accent);font-size:.95rem}
+.skills{list-style:none;padding:0;margin-top:1rem;display:flex;flex-wrap:wrap;gap:.6rem}
 .skills li{border:1px solid var(--line);padding:.25rem .8rem;border-radius:999px;font-size:.9rem}
+.skills-label{margin-top:1.4rem;color:var(--ink)}
 
 /* Footer */
 footer{background:var(--surface);border-top:1px solid var(--line)}
 .foot{max-width:960px;margin:0 auto;padding:3rem 1.5rem;display:flex;flex-wrap:wrap;gap:1.5rem 3rem;justify-content:space-between;align-items:center}
 .foot p{color:var(--muted)}
-.links{display:flex;gap:1.5rem}
+.links{display:flex;gap:1.5rem;flex-wrap:wrap}
 .links a{color:var(--accent);text-underline-offset:4px}
 .links a:hover{color:var(--ink)}
 
-/* Mobile */
 @media (max-width:720px){
   .toggle{display:block}
-  .menu{display:none;position:absolute;top:100%;left:0;right:0;flex-direction:column;gap:0;background:var(--bg);border-bottom:1px solid var(--line);padding:.5rem 1.5rem 1rem}
+  .menu{display:none;position:absolute;top:100%;left:0;right:0;flex-direction:column;align-items:stretch;gap:0;background:var(--bg);border-bottom:1px solid var(--line);padding:.5rem 1.5rem 1rem}
   .menu.show{display:flex}
-  .dropdown{position:static;min-width:0;display:none;opacity:1;visibility:visible;transform:none;box-shadow:none;border:0;border-left:1px solid var(--line);border-radius:0;margin:0 0 .5rem .9rem;background:none}
-  .has-drop:hover .dropdown,.has-drop:focus-within .dropdown{display:none}
-  .has-drop.open .dropdown{display:block}
-  .hero{padding:4.5rem 1.5rem 4rem}
+  .hero{padding:4rem 1.5rem 3rem}
+  .report{padding:1.5rem}
 }
 @media (prefers-reduced-motion:reduce){
   html{scroll-behavior:auto}
   .cursor{animation:none}
-  .dropdown{transition:none}
 }
 </style>
 </head>
@@ -80,47 +86,97 @@ footer{background:var(--surface);border-top:1px solid var(--line)}
 
 <nav class="nav" aria-label="Main">
   <div class="nav-inner">
-    <a class="brand" href="#home">alex.morgan</a>
+    <a class="brand" href="#home">ben.anderson</a>
     <button class="toggle" id="toggle" aria-expanded="false" aria-controls="menu">Menu</button>
     <ul class="menu" id="menu">
-      <li><a href="#home">Home</a></li>
-      <li class="has-drop" id="drop">
-        <button class="drop-btn" id="dropBtn" aria-haspopup="true" aria-expanded="false">Projects</button>
-        <ul class="dropdown">
-          <li><a href="projects/churn-prediction.html">Customer churn model</a></li>
-          <li><a href="projects/demand-forecasting.html">Demand forecasting</a></li>
-          <li><a href="projects/nlp-support-tickets.html">Support ticket classifier</a></li>
-          <li><a href="projects/ab-testing.html">Experimentation toolkit</a></li>
-        </ul>
-      </li>
       <li><a href="#about">About</a></li>
+      <li><a href="#experience">Experience</a></li>
+      <li><a href="#projects">Projects</a></li>
+      <li><a href="#contact">Contact</a></li>
+      <li><a class="report-link" href="Project6.html">View my report</a></li>
     </ul>
   </div>
 </nav>
 
 <main>
   <section class="hero" id="home">
-    <h1><span id="typed">I turn messy data into decisions.</span><span class="cursor" aria-hidden="true"></span></h1>
-    <p><strong>I'm Alex Morgan, a data scientist</strong> with six years of experience building forecasting, classification, and experimentation systems. My models have cut churn by 14% and saved retail teams thousands of hours of manual planning.</p>
-    <a class="cta" href="#about">Read my story</a>
+    <h1><span id="typed">I turn numbers into clear answers.</span><span class="cursor" aria-hidden="true"></span></h1>
+    <p><strong>I'm Ben Anderson,</strong> an Actuarial Science major with a Computer Science minor at Brigham Young University. I've passed Exam FM and use Excel, R, and Python to analyze data and automate work.</p>
   </section>
 
-  <section class="about" id="about">
+  <section class="featured" id="report" aria-labelledby="report-title">
+    <div class="report">
+      <h2 id="report-title">Mapping the Wild</h2>
+      <p class="sub">A case study on trail appeal across national parks</p>
+      <p>A data blog post that asks what makes a national park trail well rated. It uses regression and ANCOVA in R (with emmeans), clear visualizations, and fully visible code.</p>
+      <a class="cta" href="Project6.html">Read the full report</a>
+    </div>
+  </section>
+
+  <section class="section" id="about">
     <h2>About</h2>
-    <p>I started in applied statistics and moved into machine learning when I saw how much value sat unused in company databases. I now lead analytics projects from the first question to the deployed model.</p>
-    <p>I care about clear problem framing, reproducible pipelines, and explaining results to people who don't read code. Outside work I mentor early-career analysts and run a local data-viz meetup.</p>
+    <p>I'm working toward a B.S. in Actuarial Science at BYU (4.0 GPA) with a minor in Computer Science. My coursework covers time value of money, annuities and bond pricing, interest rate risk, probability, statistical inference, and regression modeling.</p>
+    <p>I like building small tools that remove repetitive work, and I enjoy explaining what the numbers mean.</p>
+    <p><strong style="color:var(--ink);font-weight:400">Exams:</strong> Exam FM passed (December 2023). Exam P scheduled for January 2027.</p>
+    <p class="skills-label">Skills</p>
     <ul class="skills" aria-label="Skills">
-      <li>Python</li><li>SQL</li><li>scikit-learn</li><li>PyTorch</li><li>dbt</li><li>Experiment design</li><li>Tableau</li>
+      <li>Excel</li><li>R</li><li>Python</li><li>Portuguese</li><li>C++</li><li>Blender</li><li>SQL (learning)</li>
     </ul>
+  </section>
+
+  <section class="section" id="experience">
+    <h2>Experience</h2>
+    <div class="job">
+      <h3>Financial Secretary, Porto Alegre, Brazil</h3>
+      <p class="when">May 2025 – Feb 2026 (full-time volunteer service)</p>
+      <ul>
+        <li>Processed $180,000 in supplier and housing payments and oversaw a $500,000 budget with full accounting accuracy.</li>
+        <li>Designed a new payment-processing workflow that cut supplier payment time by 85% and eliminated misdirected landlord payments.</li>
+        <li>Built a Python tool to unlock, annotate, and file payment documents automatically.</li>
+        <li>Helped coordinate relocation logistics for 180 missionaries across Rio Grande do Sul state.</li>
+        <li>Trained and mentored a new secretary over 7 weeks.</li>
+      </ul>
+    </div>
+    <div class="job">
+      <h3>Airbnb Cleaner</h3>
+      <p class="when">June 2020 – Aug 2023</p>
+      <ul><li>Kept a 4.95-star rating across 350+ guest turnovers.</li></ul>
+    </div>
+  </section>
+
+  <section class="section" id="projects">
+    <h2>Projects</h2>
+    <div class="proj">
+      <h3><a href="Project6.html">Mapping the Wild: trail appeal across national parks</a></h3>
+      <p class="tools">R, Quarto, emmeans</p>
+      <ul><li>Public-facing data story on national park trail ratings, with statistical modeling and transparent code. <a href="Project6.html">Open the report</a>.</li></ul>
+    </div>
+    <div class="proj">
+      <h3>Payment Document Automation Tool</h3>
+      <p class="tools">Python, PyPDF, Openpyxl</p>
+      <ul><li>Unlocks, annotates, and organizes payment documents, which cut manual document handling time.</li></ul>
+    </div>
+    <div class="proj">
+      <h3>System Tray Productivity Utility</h3>
+      <p class="tools">Python, PyQt6</p>
+      <ul><li>Adds one-click image saving and clipboard-to-email, removing manual steps from daily financial tasks.</li></ul>
+    </div>
+    <div class="proj">
+      <h3>Soft-Body Physics Sandbox</h3>
+      <p class="tools">Python, Pygame</p>
+      <ul><li>Recreates JellyCar-style vehicle physics with spring-mass point systems and real-time collision handling.</li></ul>
+    </div>
   </section>
 </main>
 
-<footer>
+<footer id="contact">
   <div class="foot">
-    <p>Open to new roles and collaborations.<br>Let's talk about your data.</p>
+    <p>Contact me:<br><a href="mailto:ben.anderson2005@gmail.com">ben.anderson2005@gmail.com</a></p>
     <div class="links">
-      <a href="https://www.linkedin.com/in/your-name" target="_blank" rel="noopener">LinkedIn</a>
-      <a href="https://github.com/your-name" target="_blank" rel="noopener">GitHub</a>
+      <a href="Project6.html">My report</a>
+      <!-- Replace the two URLs below with your real profile links -->
+      <a href="https://github.com/your-github-username" target="_blank" rel="noopener">GitHub</a>
+      <a href="https://www.linkedin.com/in/your-linkedin-name" target="_blank" rel="noopener">LinkedIn</a>
     </div>
   </div>
 </footer>
@@ -128,28 +184,13 @@ footer{background:var(--surface);border-top:1px solid var(--line)}
 <script>
 (function(){
   var toggle=document.getElementById('toggle'),menu=document.getElementById('menu');
-  var drop=document.getElementById('drop'),dropBtn=document.getElementById('dropBtn');
-
   toggle.addEventListener('click',function(){
     var open=menu.classList.toggle('show');
     toggle.setAttribute('aria-expanded',open);
   });
-  dropBtn.addEventListener('click',function(e){
-    e.stopPropagation();
-    var open=drop.classList.toggle('open');
-    dropBtn.setAttribute('aria-expanded',open);
-  });
-  document.addEventListener('click',function(e){
-    if(!drop.contains(e.target)){drop.classList.remove('open');dropBtn.setAttribute('aria-expanded','false');}
-  });
-  document.addEventListener('keydown',function(e){
-    if(e.key==='Escape'){drop.classList.remove('open');dropBtn.setAttribute('aria-expanded','false');}
-  });
   menu.addEventListener('click',function(e){
-    if(e.target.tagName==='A'&&e.target.getAttribute('href').charAt(0)==='#'){menu.classList.remove('show');toggle.setAttribute('aria-expanded','false');}
+    if(e.target.tagName==='A'){menu.classList.remove('show');toggle.setAttribute('aria-expanded','false');}
   });
-
-  // Typewriter headline, played once on load
   var el=document.getElementById('typed'),text=el.textContent;
   if(!window.matchMedia('(prefers-reduced-motion: reduce)').matches){
     el.textContent='';var i=0;
